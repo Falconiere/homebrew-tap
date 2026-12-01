@@ -1,28 +1,28 @@
 class Toolu < Formula
   desc "Code-quality rules for coding agents, as one native binary"
   homepage "https://github.com/Falconiere/toolu"
-  version "10.6.0"
+  version "10.6.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Falconiere/toolu/releases/download/v10.6.0/toolu-darwin-arm64.tar.gz"
-      sha256 "d30cb8cf6abe98e0d57c9db524160853d4c6527a68cd41a72ff864d70dea9111"
+      url "https://github.com/Falconiere/toolu/releases/download/v10.6.1/toolu-darwin-arm64.tar.gz"
+      sha256 "b3c8128767dfefc6993d038005918501d0af91df9df27bc8d68f1d4ecfd0f029"
     end
     on_intel do
-      url "https://github.com/Falconiere/toolu/releases/download/v10.6.0/toolu-darwin-amd64.tar.gz"
-      sha256 "85e28d89966e989c1bb381a20a01829a0bc0add8d6a113e0ebfebe9f4fda616d"
+      url "https://github.com/Falconiere/toolu/releases/download/v10.6.1/toolu-darwin-amd64.tar.gz"
+      sha256 "8b20fe51ccd6403c5ad6abd4eedd3fafa01a8f5d931ea95c413bfeae13916c4f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Falconiere/toolu/releases/download/v10.6.0/toolu-linux-arm64.tar.gz"
-      sha256 "f7cf842c703ebf64711c8f771e6d445814c2c4acc1722ee084dd78146bb32dda"
+      url "https://github.com/Falconiere/toolu/releases/download/v10.6.1/toolu-linux-arm64.tar.gz"
+      sha256 "ca43a8e7f52380c7d0c8dcaf0470c18f53155f35756e3fa594f42d79eb8e63c3"
     end
     on_intel do
-      url "https://github.com/Falconiere/toolu/releases/download/v10.6.0/toolu-linux-amd64.tar.gz"
-      sha256 "124beb7be739b5327d94d3c5ccaedae8ddc9cbdcc21cd7a76fe118b0bc08cd3d"
+      url "https://github.com/Falconiere/toolu/releases/download/v10.6.1/toolu-linux-amd64.tar.gz"
+      sha256 "95d85218c46606087504490b87e5f30a9074943349b95f069b6c6609c08720ad"
     end
   end
 
